@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "shared/db" },
+    { "path": "shared/api-zod" },
+    { "path": "shared/api-client-react" }
+  ]
+}

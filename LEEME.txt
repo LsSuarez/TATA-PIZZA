@@ -1,0 +1,32 @@
+========================================
+  TATA PIZZA - AVANCE SPRINT 1
+========================================
+
+ESTRUCTURA DEL PROYECTO:
+  backend/           <- API REST (Express + TypeScript + PostgreSQL)
+  frontend-cliente/  <- Portal del cliente (React + Vite)
+  frontend-admin/    <- Panel de administración (React + Vite)
+  presentacion/      <- Slides del Sprint 1
+  shared/            <- Código compartido (base de datos, tipos, etc.)
+
+PARA CORRER EL SISTEMA:
+  1. Instalar Node.js 20+ desde https://nodejs.org
+  2. Ejecutar:  npm install -g pnpm
+  3. Ir a https://neon.tech, crear BD gratis y copiar la URL
+  4. Editar backend/.env y shared/db/.env -> reemplazar DATABASE_URL
+  5. En terminal desde esta carpeta: pnpm install
+  6. En terminal desde shared/db:    pnpm run push
+  7. Ejecutar INICIAR-WINDOWS.bat (o INICIAR-MAC-LINUX.sh)
+
+URLs del sistema:
+  Portal cliente : http://localhost:5173
+  Panel admin    : http://localhost:5174
+  API backend    : http://localhost:8080/api/menu
+
+FUNCIONALIDADES SPRINT 1:
+  HU-01  Registro de usuario    -> http://localhost:5173/sign-up
+  HU-02  Login con JWT          -> http://localhost:5173/sign-in
+  HU-03  Recuperar contraseña   -> http://localhost:5173/sign-in (Forgot password)
+  HU-04  Menú de pizzas         -> http://localhost:5173/menu
+  HU-06  Carrito de compras     -> http://localhost:5173/cart (requiere login)
+========================================

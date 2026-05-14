@@ -1,0 +1,1 @@
+{"version":3,"file":"submitPaymentBody.d.ts","sourceRoot":"","sources":["../../../src/generated/types/submitPaymentBody.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AAEH,MAAM,WAAW,iBAAiB;IAChC,aAAa,EAAE,MAAM,CAAC;IACtB,gBAAgB;IAChB,eAAe,CAAC,EAAE,MAAM,GAAG,IAAI,CAAC;CACjC"}
